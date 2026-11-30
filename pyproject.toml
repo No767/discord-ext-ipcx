@@ -51,7 +51,7 @@ dev = [
 ]
 lint = [
     "ruff~=0.17.1",
-    "ty==0.0.104",
+    "ty==0.0.113",
 ]
 docs = [
     "sphinx==9.0.4",
@@ -61,8 +61,8 @@ docs = [
 ]
 examples = [
     "quart==0.22.0",
-    "fastapi~=0.163.1",
-    "uvicorn~=0.54.0",
+    "fastapi~=0.165.0",
+    "uvicorn~=0.55.0",
     "httptools~=0.9.0",
     "uvloop~=0.23.0; sys_platform != 'win32'"
 ]
