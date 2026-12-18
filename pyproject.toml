@@ -51,7 +51,7 @@ dev = [
 ]
 lint = [
     "ruff~=0.17.1",
-    "ty==1.4.0",
+    "ty==1.5.0",
 ]
 docs = [
     "sphinx==9.0.4",
@@ -62,7 +62,7 @@ docs = [
 examples = [
     "quart==0.22.0",
     "fastapi~=0.168.0",
-    "uvicorn~=0.56.0",
+    "uvicorn~=0.58.0",
     "httptools~=0.9.0",
     "uvloop~=0.24.0; sys_platform != 'win32'"
 ]
@@ -202,5 +202,5 @@ module-root = ""
 namespace = true
 
 [build-system]
-requires = ["uv_build>=0.13.1,<0.14.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
