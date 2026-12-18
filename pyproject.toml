@@ -62,9 +62,7 @@ docs = [
 examples = [
     "quart==0.22.0",
     "fastapi~=0.168.0",
-    "uvicorn~=0.58.0",
-    "httptools~=0.9.0",
-    "uvloop~=0.24.0; sys_platform != 'win32'"
+    "granian~=2.8.10",
 ]
 
 
