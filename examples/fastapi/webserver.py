@@ -3,8 +3,9 @@ from __future__ import annotations
 from contextlib import asynccontextmanager
 from typing import TYPE_CHECKING
 
-import uvicorn
 from fastapi import FastAPI
+from granian import Granian
+from granian.constants import Interfaces
 
 from discord.ext import ipcx
 
@@ -41,4 +42,5 @@ async def index() -> str:
 
 
 if __name__ == "__main__":
-    uvicorn.run(app)
+    server = Granian("webserver:app", interface=Interfaces.ASGI)
+    server.serve()
