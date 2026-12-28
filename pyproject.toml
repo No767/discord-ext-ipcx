@@ -61,7 +61,7 @@ docs = [
 ]
 examples = [
     "quart==0.22.0",
-    "fastapi~=0.168.0",
+    "fastapi~=0.169.1",
     "granian~=2.8.10",
 ]
 
