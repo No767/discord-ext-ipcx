@@ -239,24 +239,24 @@ wheels = [
 
 [[package]]
 name = "anyio"
-version = "4.16.0"
+version = "4.17.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "idna" },
     { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz", hash = "sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb", size = 310971, upload-time = "2026-11-01T11:20:07.282Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz", hash = "sha256:2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87", size = 319901, upload-time = "2026-12-29T22:16:42.035Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl", hash = "sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026", size = 134521, upload-time = "2026-11-01T11:20:05.59Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/91/e3093099b1b5fc519da2d0a3c08068408f0e9693481ae7bce5ccfd444280/anyio-4.17.0-py3-none-any.whl", hash = "sha256:211f4001d0faeb9c51acbb0555f063aa074a1b19f93ae577af258c1a4b6db765", size = 134670, upload-time = "2026-12-29T22:16:40.7Z" },
 ]
 
 [[package]]
 name = "attrs"
-version = "26.1.0"
+version = "26.2.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c03148528be8cac2408564a6c9a0cc7e9171802bc1d26985/attrs-26.1.0.tar.gz", hash = "sha256:d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32", size = 952055, upload-time = "2026-03-19T14:22:25.026Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/66/87/815d4a9039fe91f01dfdc85910dd6abf5ff54b2c31b81b90f7f68c8a0566/attrs-26.2.0.tar.gz", hash = "sha256:6e19876ece1d8bd5020d0b66478b4142e1e24ba33a98e56124f3fec104b5fcb2", size = 1028795, upload-time = "2026-12-31T16:03:05.922Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl", hash = "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309", size = 67548, upload-time = "2026-03-19T14:22:23.645Z" },
+    { url = "https://files.pythonhosted.org/packages/92/bc/6d77147126e7a81d55e070bd81afc89fdfaf515864afa20c1c63c4b9188b/attrs-26.2.0-py3-none-any.whl", hash = "sha256:8ce5fc34601b12750c76ec11f80e940ae90a292b2f881d7f20a2a5a7a6a5f410", size = 70706, upload-time = "2026-12-31T16:03:04.67Z" },
 ]
 
 [[package]]
@@ -900,6 +900,10 @@ wheels = [
 name = "hypercorn"
 version = "0.18.0"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 dependencies = [
     { name = "h11" },
     { name = "h2" },
@@ -909,6 +913,24 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/44/01/39f41a014b83dd5c795217362f2ca9071cf243e6a75bdcd6cd5b944658cc/hypercorn-0.18.0.tar.gz", hash = "sha256:d63267548939c46b0247dc8e5b45a9947590e35e64ee73a23c074aa3cf88e9da", size = 68420, upload-time = "2025-11-08T13:54:04.78Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/93/35/850277d1b17b206bd10874c8a9a3f52e059452fb49bb0d22cbb908f6038b/hypercorn-0.18.0-py3-none-any.whl", hash = "sha256:225e268f2c1c2f28f6d8f6db8f40cb8c992963610c5725e13ccfcddccb24b1cd", size = 61640, upload-time = "2025-11-08T13:54:03.202Z" },
+]
+
+[[package]]
+name = "hypercorn"
+version = "0.19.2"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.13'",
+]
+dependencies = [
+    { name = "h11" },
+    { name = "h2" },
+    { name = "priority" },
+    { name = "wsproto" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/49/72/16a2ccc7a3184615929d17bbd104541cb1bf962e705c48861a667c17f8de/hypercorn-0.19.2.tar.gz", hash = "sha256:b21647f5d29fcf71fbdae3d569174754a23ab2732bdd38a9f5c4c1d1571eebef", size = 77558, upload-time = "2026-12-30T21:51:27.147Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c5/f6/3a93ddaefeefd359d923305c8150029f06bb5813b7713c64f8c9bfb06047/hypercorn-0.19.2-py3-none-any.whl", hash = "sha256:eeacf42f5f1d205ba7017eb93ccffae64d31b20c009e088c3e2135b981e4f372", size = 64555, upload-time = "2026-12-30T21:51:26.159Z" },
 ]
 
 [[package]]
@@ -931,11 +953,11 @@ wheels = [
 
 [[package]]
 name = "imagesize"
-version = "2.0.2"
+version = "2.0.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4e/fb/adf4e1fb668393ecc68a7bc6dda026fc9c398aebe9c9f087ef0b30084dba/imagesize-2.0.2.tar.gz", hash = "sha256:04bb6059acb22cbc4bc4bd6f292bd8ade46cd9fa0aa26095eb94e21611d38196", size = 1884037, upload-time = "2026-12-26T16:34:24.764Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/a8/2c59155d7fc553f74977091f0ee0a1f0263d5757d9df958cdbef3fd6d55b/imagesize-2.0.3.tar.gz", hash = "sha256:b8ab763e4ccac42ba1c74a8de03beecb663ec2a826bc3394c939e97980880608", size = 1886292, upload-time = "2027-01-01T13:01:05.186Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/8a/6fb4f94d59d54be96b336705c5612ec887d623e1f2ceeda4bbf1ebb236bd/imagesize-2.0.2-py3-none-any.whl", hash = "sha256:773fe3b5e22e47d08165711c7ac7e5d76bb1093d906bfe2e6e4492915085b180", size = 14903, upload-time = "2026-12-26T16:34:23.747Z" },
+    { url = "https://files.pythonhosted.org/packages/d3/9d/359f17f5ae3682c84451cd211d56bf01b4daa7fceb5ccb64be31a8b43d03/imagesize-2.0.3-py3-none-any.whl", hash = "sha256:db707a48f86200feb69d329b1b41af53c87354aa094987e542f7f1f3623838c5", size = 16061, upload-time = "2027-01-01T13:01:04.084Z" },
 ]
 
 [[package]]
@@ -1572,7 +1594,8 @@ dependencies = [
     { name = "blinker" },
     { name = "click" },
     { name = "flask" },
-    { name = "hypercorn" },
+    { name = "hypercorn", version = "0.18.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "hypercorn", version = "0.19.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "itsdangerous" },
     { name = "jinja2" },
     { name = "markupsafe" },
